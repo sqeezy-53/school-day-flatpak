@@ -2,16 +2,14 @@
 
 # Школьный день
 
-Бесплатное приложение для расписания уроков и домашних заданий на Linux. Данные автоматически синхронизируются с телефоном в одной локальной сети.
+Бесплатное приложение для расписания уроков и домашних заданий на Linux. Данные автоматически синхронизируются с несколькими телефонами в одной локальной сети.
 
-![Расписание School Day](https://raw.githubusercontent.com/sqeezy-53/school-day/c4da2bb43e80a1939f544ef2beeb92fb7aef57e4/docs/screenshots/desktop-schedule-1.0.0.png)
+![Расписание School Day](docs/screenshots/desktop-schedule-1.1.0.png)
 
 <details>
 <summary>Ещё скриншоты</summary>
 
-![Домашние задания](https://raw.githubusercontent.com/sqeezy-53/school-day/c4da2bb43e80a1939f544ef2beeb92fb7aef57e4/docs/screenshots/desktop-homework-1.0.0.png)
-
-![Настройки](https://raw.githubusercontent.com/sqeezy-53/school-day/c4da2bb43e80a1939f544ef2beeb92fb7aef57e4/docs/screenshots/desktop-settings-1.0.0.png)
+![Недельное расписание](docs/screenshots/desktop-week-1.1.0.png)
 
 </details>
 
@@ -19,7 +17,7 @@
 
 **Linux x86-64.** Установите Flatpak и откройте файл установки в центре приложений. [Установка Flatpak](https://flathub.org/en/setup) · [Файл установки «Школьного дня»](https://sqeezy-53.github.io/school-day-flatpak/school-day.flatpakref)
 
-Обновления из подписанного источника появятся в центре приложений. Отдельный файл `.flatpak` можно скачать на [странице выпусков](https://github.com/sqeezy-53/school-day-flatpak/releases).
+Обновления из подписанного источника появятся в центре приложений. Отдельный файл `.flatpak` можно скачать на [странице последнего выпуска](https://github.com/sqeezy-53/school-day-flatpak/releases/latest).
 
 ## Участие в проекте
 
