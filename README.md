@@ -17,7 +17,7 @@
 
 **Linux x86-64.** Установите Flatpak и откройте файл установки в центре приложений. [Установка Flatpak](https://flathub.org/en/setup) · [Файл установки «Школьного дня»](https://sqeezy-53.github.io/school-day-flatpak/v2/school-day.flatpakref)
 
-Обновления из подписанного источника появятся в центре приложений. [Скачать файл Flatpak 1.1.1](https://github.com/sqeezy-53/school-day-flatpak/releases/download/v1.1.1/school-day-1.1.1-x86_64.flatpak) · [Выпуски](https://github.com/sqeezy-53/school-day-flatpak/releases/latest)
+Обновления из подписанного источника появятся в центре приложений. [Скачать файл Flatpak 1.1.2](https://github.com/sqeezy-53/school-day-flatpak/releases/download/v1.1.2/school-day-1.1.2-x86_64.flatpak) · [Выпуски](https://github.com/sqeezy-53/school-day-flatpak/releases/latest)
 
 Если у вас установлен Flatpak 1.0.1, закройте приложение и один раз подключите новый источник. Расписание и ДЗ сохранятся.
 
